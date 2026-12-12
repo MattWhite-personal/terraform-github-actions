@@ -20,6 +20,9 @@ updates:
   - package-ecosystem: "github-actions"
     directory: "/"
     open-pull-requests-limit: 0
+    ignore:
+      # TEMPORARY 2026-12-12 HCSEC-2026-64
+      - dependency-name: "hashicorp/setup-terraform"
     schedule:
       interval: "weekly"
       day: "saturday"
@@ -32,6 +35,9 @@ updates:
   - package-ecosystem: "terraform"
     directory: "/terraform"
     open-pull-requests-limit: 0
+    ignore:
+      # TEMPORARY 2026-12-12 HCSEC-2026-64
+      - dependency-name: "*"
     schedule:
       interval: "weekly"
       day: "saturday"
