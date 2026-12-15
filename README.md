@@ -15,6 +15,8 @@ This is a sample repository that shows how to use GitHub Actions workflows to ma
 5. Another GitHub Actions workflow will trigger from the main branch and execute the changes using Terraform.
 6. A regularly scheduled GitHub Action workflow should also run to look for any configuration drift in your environment and create a new issue if changes are detected.
 
+The `home-wellbeing.tfttest.matthewjwhite.co.uk` CNAME and its `_dnsauth` TXT record read development Front Door outputs from `home-wellbeing-dev.tfstate`. The DNS workflow identity needs Azure Blob data-plane read access to that state. **This grants access to the entire state, including the home-wellbeing SWA client secret**, not just the outputs. The validation token is published in public DNS; treat plans, state and workflow access accordingly. Home-wellbeing must apply its Front Door resources before this configuration can plan.
+
 ## Workflows
 
 1. [**Terraform Unit Tests**](.github/workflows/tf-unit-tests.yml)
