@@ -66,6 +66,12 @@ module "tftest-records" {
       isAlias = false
     },
     {
+      name    = "home-wellbeing",
+      record  = data.terraform_remote_state.home_wellbeing_dev.outputs.front_door_endpoint_hostname,
+      ttl     = 300,
+      isAlias = false
+    },
+    {
       name    = "nhty6l3pj4xw4kj6tybz",
       record  = "verify.squarespace.com",
       isAlias = false
@@ -96,6 +102,11 @@ module "tftest-records" {
   ptr-records = []
   srv-records = []
   txt-records = [
+    {
+      name    = "_dnsauth.home-wellbeing",
+      ttl     = 300,
+      records = [data.terraform_remote_state.home_wellbeing_dev.outputs.front_door_validation_token]
+    },
     {
       name = "@",
       records = [
