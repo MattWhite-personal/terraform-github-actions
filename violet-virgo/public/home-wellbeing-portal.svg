@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+  <title id="title">Illustrative Home Wellbeing portal</title>
+  <desc id="desc">A fictional portal shows a last-updated time, an example timeline of household events, and a reminder that it is not medical monitoring.</desc>
+  <rect width="1200" height="760" rx="28" fill="#eaf1f5"/>
+  <rect x="60" y="52" width="1080" height="656" rx="20" fill="#fff"/>
+  <path d="M80 52h1040a20 20 0 0 1 20 20v50H60V72a20 20 0 0 1 20-20z" fill="#183c51"/>
+  <circle cx="102" cy="87" r="16" fill="#67b6a7"/>
+  <path d="M93 89l9-8 9 8v8h-6v-6h-6v6h-6z" fill="#183c51"/>
+  <text x="135" y="95" fill="#fff" font-family="Arial, sans-serif" font-size="24" font-weight="700">Home Wellbeing</text>
+  <text x="1038" y="94" text-anchor="end" fill="#c6dce4" font-family="Arial, sans-serif" font-size="16">CONCEPT</text>
+  <text x="108" y="188" fill="#18324a" font-family="Arial, sans-serif" font-size="32" font-weight="700">Activity at home</text>
+  <text x="108" y="222" fill="#607587" font-family="Arial, sans-serif" font-size="18">An example view for family members</text>
+  <rect x="108" y="258" width="614" height="385" rx="14" fill="#f8fafb" stroke="#dce6eb" stroke-width="2"/>
+  <text x="139" y="306" fill="#18324a" font-family="Arial, sans-serif" font-size="23" font-weight="700">Recent events</text>
+  <text x="139" y="340" fill="#607587" font-family="Arial, sans-serif" font-size="16">Today · fictional example</text>
+  <path d="M157 382v178" stroke="#c8dadc" stroke-width="3"/>
+  <circle cx="157" cy="393" r="9" fill="#39978a"/>
+  <text x="187" y="390" fill="#18324a" font-family="Arial, sans-serif" font-size="20" font-weight="700">Motion detected</text>
+  <text x="187" y="417" fill="#607587" font-family="Arial, sans-serif" font-size="17">Living room · 10:15</text>
+  <circle cx="157" cy="473" r="9" fill="#39978a"/>
+  <text x="187" y="470" fill="#18324a" font-family="Arial, sans-serif" font-size="20" font-weight="700">Light switched on</text>
+  <text x="187" y="497" fill="#607587" font-family="Arial, sans-serif" font-size="17">Kitchen · 09:20</text>
+  <circle cx="157" cy="553" r="9" fill="#39978a"/>
+  <text x="187" y="550" fill="#18324a" font-family="Arial, sans-serif" font-size="20" font-weight="700">Door opened</text>
+  <text x="187" y="577" fill="#607587" font-family="Arial, sans-serif" font-size="17">Front door · 08:40</text>
+  <rect x="748" y="258" width="344" height="152" rx="14" fill="#edf6f5" stroke="#d0e7e2" stroke-width="2"/>
+  <text x="775" y="304" fill="#18324a" font-family="Arial, sans-serif" font-size="20" font-weight="700">Information updated</text>
+  <text x="775" y="341" fill="#22746c" font-family="Arial, sans-serif" font-size="25" font-weight="700">Today at 10:20</text>
+  <text x="775" y="373" fill="#607587" font-family="Arial, sans-serif" font-size="16">Example time only</text>
+  <rect x="748" y="430" width="344" height="213" rx="14" fill="#fff8eb" stroke="#f0dfbd" stroke-width="2"/>
+  <text x="775" y="476" fill="#654b24" font-family="Arial, sans-serif" font-size="20" font-weight="700">A helpful reminder</text>
+  <text x="775" y="513" fill="#735f40" font-family="Arial, sans-serif" font-size="17">Events are not a measure</text>
+  <text x="775" y="538" fill="#735f40" font-family="Arial, sans-serif" font-size="17">of health or safety. This is</text>
+  <text x="775" y="563" fill="#735f40" font-family="Arial, sans-serif" font-size="17">not medical monitoring or</text>
+  <text x="775" y="588" fill="#735f40" font-family="Arial, sans-serif" font-size="17">an emergency service.</text>
+  <text x="108" y="680" fill="#728898" font-family="Arial, sans-serif" font-size="16">Illustrative mock-up · not a working portal</text>
+</svg>
