@@ -11,7 +11,7 @@ tags:
   - "opsview"
   - "plugin"
   - "snmp"
-heroImage: "/blog-monitoring-header.png"
+heroImage: "/hero-monitoring.svg"
 description: "Technote that demonstrates how to monitor Dell Equallogic storage arrays over SNMP and how to feed that data into a monitoring product such as Nagios or Opsview"
 ---
 

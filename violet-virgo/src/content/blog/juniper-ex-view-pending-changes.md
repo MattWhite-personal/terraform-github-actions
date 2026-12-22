@@ -8,7 +8,7 @@ tags:
   - "ex"
   - "juniper"
   - "switch"
-heroImage: "/blog-network-header.png"
+heroImage: "/hero-network-config.svg"
 description: "Short technote that describes how to compare the pending changes to a JunOS device against the current running configuration"
 ---
 

@@ -11,7 +11,7 @@ tags:
   - "nsclient"
   - "opsview"
   - "windows-update"
-heroImage: "/blog-monitoring-header.png"
+heroImage: "/hero-monitoring.svg"
 description: "Technote on how to use a VBScript to check the status of pending Windows Updates on a Windows Server and report back to a Nagios/Opsview monitoring instance using NRPE"
 ---
 

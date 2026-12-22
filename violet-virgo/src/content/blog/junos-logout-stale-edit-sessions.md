@@ -7,7 +7,7 @@ categories:
 tags:
   - "juniper"
   - "junos"
-heroImage: "/blog-network-header.png"
+heroImage: "/hero-network-config.svg"
 description: "Short technote that describes how to logout a stale user session on a JunOS device"
 ---
 

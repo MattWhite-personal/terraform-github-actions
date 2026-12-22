@@ -12,7 +12,7 @@ tags:
   - "script"
   - "windows"
   - "windows-10"
-heroImage: "/blog-intune-tech.png"
+heroImage: "/hero-devices.svg"
 description: "The blog post discusses the challenge of mapping legacy file shares for devices joined to Microsoft Entra ID. As organizations transition to modern IT environments using Azure AD and Microsoft Intune, they often face difficulties in providing access to on-premises file shares. The author describes a solution involving PowerShell scripts to map network drives at user sign-in, addressing the limitations of traditional methods like Group Policy Preferences and login scripts. This approach supports both dedicated and shared devices, ensuring seamless access to legacy file shares while moving towards a modern desktop infrastructur"
 ---
 

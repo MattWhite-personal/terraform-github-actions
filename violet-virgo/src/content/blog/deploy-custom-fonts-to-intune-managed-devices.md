@@ -11,7 +11,7 @@ tags:
   - "powershell"
   - "scripting"
   - "windows-10"
-heroImage: "/blog-intune-tech.png"
+heroImage: "/hero-devices.svg"
 description: "Technote that describes how to package and deploy font files to Intune managed Windows devices using the Win32App packaging construct"
 ---
 

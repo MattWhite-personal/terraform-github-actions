@@ -12,7 +12,7 @@ tags:
   - "nagios"
   - "opsview"
   - "vmware"
-heroImage: "/blog-monitoring-header.png"
+heroImage: "/hero-monitoring.svg"
 description: "very short tech note that links to historical HP article to monitor HP servers using native support tooling"
 ---
 

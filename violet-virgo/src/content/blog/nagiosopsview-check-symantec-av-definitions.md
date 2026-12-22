@@ -10,7 +10,7 @@ tags:
   - "nrpe"
   - "opsview"
   - "symantec"
-heroImage: "/blog-monitoring-header.png"
+heroImage: "/hero-monitoring.svg"
 description: "Historical Technote that describes how to check the age of Symantec Endpoint Protection Antivirus definitions and report that data back to a monitoring service such as Nagios or Opsview"
 ---
 

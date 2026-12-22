@@ -10,7 +10,7 @@ tags:
   - "dr"
   - "server"
   - "tape"
-heroImage: "/blog-data-backup.png"
+heroImage: "/hero-backup.svg"
 description: "The blog post provides an opion on the requirement to protect IT business data. It was written working for a previous IT firm and whilst the technologies have moved on the sentiment about protecting data and services is still relevant"
 ---
 

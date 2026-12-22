@@ -12,7 +12,7 @@ tags:
   - "replication"
   - "restore"
   - "symantec"
-heroImage: "/blog-data-backup.png"
+heroImage: "/hero-backup.svg"
 description: "The blog post provides an overview for how data restore from DFSr replicated folders using Volume Shadow Copy. It is based on an obsolete version of Symantec BackupExec 12.5"
 ---
 

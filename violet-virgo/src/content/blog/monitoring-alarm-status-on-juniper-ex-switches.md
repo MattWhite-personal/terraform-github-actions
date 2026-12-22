@@ -10,7 +10,7 @@ tags:
   - "monitoring"
   - "opsview"
   - "switch"
-heroImage: "/blog-network-header.png"
+heroImage: "/hero-monitoring.svg"
 description: "Historical post that looks at how to enable OID monitoring of chassis alarms on Juniper EX switches using monitoring tools such as Negios, Zabbix or Opsview"
 ---
 

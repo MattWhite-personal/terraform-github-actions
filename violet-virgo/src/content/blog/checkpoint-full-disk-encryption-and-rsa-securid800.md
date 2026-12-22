@@ -10,7 +10,7 @@ tags:
   - "rsa"
   - "securid"
   - "sid800"
-heroImage: "/blog-data-backup.png"
+heroImage: "/hero-identity.svg"
 description: "Historical observations when dealing with CheckPoint Full Disk Encryption product and RSA SecurID tokens"
 ---
 

@@ -9,7 +9,7 @@ tags:
   - "powershell"
   - "reporting"
   - "script"
-heroImage: "/blog-intune-tech.png"
+heroImage: "/hero-identity.svg"
 description: "Short technote demonstrating how to use PowerShell to report on inactive user accounts"
 ---
 

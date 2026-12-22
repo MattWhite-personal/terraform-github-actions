@@ -11,7 +11,7 @@ tags:
   - "packetloss"
   - "routing"
   - "ssg"
-heroImage: "/blog-network-header.png"
+heroImage: "/hero-network.svg"
 description: "Historical technote that highlights an issue with Juniper ScreenOS clusters on the same network link. The issue is related to how the clusters generate the virtual MAC address"
 ---
 

@@ -8,7 +8,7 @@ tags:
   - "infrastructure as code"
   - "DNS"
   - "automation"
-heroImage: "/blog-terraform-dns.png"
+heroImage: "/hero-dns.svg"
 description: "How to manage DNS zones and records in Microsoft Azure DNS with Terraform used to manage the infrastructure as code and optional delivery of MTA-STS hosting for mail security."
 ---
 

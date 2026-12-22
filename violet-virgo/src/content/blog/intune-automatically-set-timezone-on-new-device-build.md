@@ -10,7 +10,7 @@ tags:
   - "microsoft"
   - "powershell"
   - "script"
-heroImage: "/blog-intune-timezone.png"
+heroImage: "/hero-timezone.svg"
 description: "Technote that provides a script to discover the geo location of a device enrolling into Intune and use that geo location to map that to a valid timezone and set that on the client device"
 ---
 

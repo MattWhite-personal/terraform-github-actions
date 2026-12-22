@@ -9,7 +9,7 @@ tags:
   - "ospf"
   - "screenos"
   - "vpn"
-heroImage: "/blog-network-header.png"
+heroImage: "/hero-network.svg"
 description: "Technote that describes how to use OSPF network protocol to deliver resilience across site to site vpn links on Juniper ScreenOS firewall appliances"
 ---
 
