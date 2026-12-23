@@ -10,7 +10,7 @@ tags:
   - "nagios"
   - "nrpe"
   - "opsview"
-heroImage: "/blog-monitoring-header.png"
+heroImage: "/hero-monitoring.svg"
 description: "Technote and Visual Basic script to check the live definition version of the E-Trust Antivirus package and when used in conjuction with Windows monitoring toolings in Nagios / Opsview report the age of the definitions and whether that is acceptable or not"
 ---
 

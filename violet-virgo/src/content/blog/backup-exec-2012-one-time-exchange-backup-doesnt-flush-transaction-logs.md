@@ -8,7 +8,7 @@ tags:
   - "backup-exec"
   - "exchange-2010"
   - "symantec"
-heroImage: "/blog-data-backup.png"
+heroImage: "/hero-backup.svg"
 description: "Short technote that looks at how Symantec Backup Exec handles one time backup jobs for Exchange Server"
 ---
 

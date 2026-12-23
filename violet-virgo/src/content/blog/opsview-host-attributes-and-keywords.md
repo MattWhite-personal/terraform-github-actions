@@ -11,7 +11,7 @@ tags:
   - "nagios"
   - "opsview"
   - "snmp"
-heroImage: "/blog-monitoring-header.png"
+heroImage: "/hero-monitoring.svg"
 description: ""
 ---
 

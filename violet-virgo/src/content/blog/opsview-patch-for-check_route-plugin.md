@@ -10,7 +10,7 @@ tags:
   - "route"
   - "traceroute"
   - "tracert"
-heroImage: "/blog-monitoring-header.png"
+heroImage: "/hero-monitoring.svg"
 description: "Short technote that outlines a fix to the code of the Opsivew check_route plugin"
 ---
 

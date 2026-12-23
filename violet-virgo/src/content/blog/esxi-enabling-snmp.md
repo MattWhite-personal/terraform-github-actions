@@ -10,7 +10,7 @@ tags:
   - "hp"
   - "monitoring"
   - "snmp"
-heroImage: "/blog-monitoring-header.png"
+heroImage: "/hero-monitoring.svg"
 description: "Historical technote about the availability of SNMP via ESXi and how to turn it on when it is disabled by default"
 ---
 

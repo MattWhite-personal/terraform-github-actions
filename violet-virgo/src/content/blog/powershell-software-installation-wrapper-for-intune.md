@@ -12,7 +12,7 @@ tags:
   - "powershell"
   - "script"
   - "windows-10"
-heroImage: "/blog-intune-tech.png"
+heroImage: "/hero-devices.svg"
 description: "Conceptual blog post to demonstrate how to download and install applications to an Intune managed device before the Win32App construct was introduced. It uses the PowerShell script execution capability to download the binaries and then execute the installer"
 ---
 

@@ -8,7 +8,7 @@ tags:
   - "juniper"
   - "rancid"
   - "switch"
-heroImage: "/blog-monitoring-header.png"
+heroImage: "/hero-network.svg"
 description: "how to use RANCID to create backups of Juniper EX switches based upon configuration changes"
 ---
 

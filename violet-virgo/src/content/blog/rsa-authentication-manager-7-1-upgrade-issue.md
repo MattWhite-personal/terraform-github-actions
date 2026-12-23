@@ -6,7 +6,7 @@ categories:
 tags:
   - "password"
   - "rsa"
-heroImage: "/blog-data-backup.png"
+heroImage: "/hero-identity.svg"
 description: "Technote that describes how to recover RSA Authentication Manager during an upgrade if the password is changed"
 ---
 

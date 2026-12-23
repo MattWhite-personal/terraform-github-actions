@@ -7,7 +7,7 @@ tags:
   - "asa"
   - "cisco"
   - "routing"
-heroImage: "/blog-network-header.png"
+heroImage: "/hero-network.svg"
 description: "short technote that describes how to ensure that traffic routing across an ASA Series Cisco firewall is not routed asymetrically"
 ---
 

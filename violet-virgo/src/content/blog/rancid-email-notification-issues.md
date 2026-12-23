@@ -11,7 +11,7 @@ tags:
   - "routers"
   - "switches"
   - "wireless"
-heroImage: "/blog-monitoring-header.png"
+heroImage: "/hero-network.svg"
 description: "Making changes to a Postfix deployment to integrate mail flow for RANCID notifications"
 ---
 

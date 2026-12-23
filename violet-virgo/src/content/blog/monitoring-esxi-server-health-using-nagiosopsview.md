@@ -13,7 +13,7 @@ tags:
   - "monitoring"
   - "nagios"
   - "opsview"
-heroImage: "/blog-monitoring-header.png"
+heroImage: "/hero-monitoring.svg"
 description: "Technote that describes how to monitor the health of ESXi hosts using open source monitoring tools such as Nagios or Opsview"
 ---
 

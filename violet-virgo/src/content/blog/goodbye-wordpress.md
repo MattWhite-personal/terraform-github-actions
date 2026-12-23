@@ -6,7 +6,7 @@ categories:
 tags:
   - "Wordpress"
   - "Astro"
-heroImage: "/new-blog-header.png"
+heroImage: "/hero-blog.svg"
 description: "Describing the next iteration in my personal blog's life as it moves from IaaS hosted Wordpress site to an Azure Static Web App with the infrastructure deployed through Terraform; all content hosted in Github and deployed via CI/CD pipelines in Github Actions"
 ---
 

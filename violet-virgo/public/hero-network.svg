@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600" role="img" aria-labelledby="title desc">
+  <title id="title">Networks and connectivity</title>
+  <desc id="desc">Network devices connected by branching paths, representing routing, switching and resilient links.</desc>
+  <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#11364a"/><stop offset="1" stop-color="#235e68"/></linearGradient></defs>
+  <rect width="1200" height="600" fill="url(#bg)"/>
+  <circle cx="912" cy="298" r="205" fill="#fff" opacity=".06"/><circle cx="912" cy="298" r="145" fill="#fff" opacity=".07"/>
+  <g fill="none" stroke="#90d5c7" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M715 300h86m182 0h86M894 239v-65m0 252v-65"/>
+    <path d="M752 300v-86h72m212 86v86h-72" stroke-dasharray="9 13" opacity=".7"/>
+    <rect x="801" y="239" width="182" height="122" rx="14" fill="#eaf7f3"/>
+    <rect x="665" y="265" width="88" height="70" rx="10" fill="#4a8f88"/>
+    <rect x="1069" y="265" width="88" height="70" rx="10" fill="#4a8f88"/>
+    <rect x="849" y="125" width="90" height="49" rx="9" fill="#4a8f88"/>
+    <rect x="849" y="426" width="90" height="49" rx="9" fill="#4a8f88"/>
+    <path d="M835 276h112m-112 25h112m-112 25h112" stroke="#4a8f88"/>
+  </g>
+  <g fill="#90d5c7"><circle cx="851" cy="276" r="5"/><circle cx="851" cy="301" r="5"/><circle cx="851" cy="326" r="5"/></g>
+  <text x="78" y="215" fill="#acdcd1" font-family="Arial, sans-serif" font-size="21" font-weight="700" letter-spacing="3">INFRASTRUCTURE NOTES</text>
+  <text x="78" y="292" fill="#fff" font-family="Arial, sans-serif" font-size="62" font-weight="700">Networks &amp;</text>
+  <text x="78" y="365" fill="#fff" font-family="Arial, sans-serif" font-size="62" font-weight="700">connectivity</text>
+  <text x="80" y="419" fill="#c6e7e1" font-family="Arial, sans-serif" font-size="23">Routing, switching and resilience</text>
+</svg>

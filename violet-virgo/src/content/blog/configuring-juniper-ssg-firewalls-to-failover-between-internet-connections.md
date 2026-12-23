@@ -9,7 +9,7 @@ tags:
   - "internet"
   - "juniper"
   - "ssg"
-heroImage: "/blog-network-header.png"
+heroImage: "/hero-network.svg"
 description: "The blog post provides a detailed guide on setting up failover for Juniper SSG firewalls. It explains how to configure the firewall to use track-IP for monitoring IP addresses and automatically switch between primary and secondary internet connections in case of failure. The post covers the steps to move interfaces into separate virtual routers, set up default routes, and ensure internal users can route through both connections. This setup helps maintain internet connectivity and enhances network reliability"
 ---
 

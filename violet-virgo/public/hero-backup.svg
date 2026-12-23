@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600" role="img" aria-labelledby="title desc">
+  <title id="title">Backup and recovery</title>
+  <desc id="desc">Files moving between storage and a protected copy, representing backup and recovery.</desc>
+  <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#11364a"/><stop offset="1" stop-color="#235e68"/></linearGradient></defs>
+  <rect width="1200" height="600" fill="url(#bg)"/>
+  <circle cx="912" cy="298" r="205" fill="#fff" opacity=".06"/><circle cx="912" cy="298" r="145" fill="#fff" opacity=".07"/>
+  <g stroke="#90d5c7" stroke-width="8" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="708" y="231" width="150" height="156" rx="14" fill="#eaf7f3"/>
+    <path d="M733 270h99m-99 31h99m-99 31h99" fill="none" stroke="#4a8f88"/>
+    <path d="M882 271h64m-16-16 16 16-16 16m16 44h-64m16-16-16 16 16 16" fill="none"/>
+    <path d="M975 228l59-23 59 23v67c0 52-32 81-59 94-27-13-59-42-59-94z" fill="#eaf7f3"/>
+    <path d="M1009 294l18 18 35-39" fill="none" stroke="#4a8f88"/>
+  </g>
+  <text x="78" y="215" fill="#acdcd1" font-family="Arial, sans-serif" font-size="21" font-weight="700" letter-spacing="3">INFRASTRUCTURE NOTES</text>
+  <text x="78" y="292" fill="#fff" font-family="Arial, sans-serif" font-size="62" font-weight="700">Backup &amp;</text>
+  <text x="78" y="365" fill="#fff" font-family="Arial, sans-serif" font-size="62" font-weight="700">recovery</text>
+  <text x="80" y="419" fill="#c6e7e1" font-family="Arial, sans-serif" font-size="23">Protecting data and restoring services</text>
+</svg>

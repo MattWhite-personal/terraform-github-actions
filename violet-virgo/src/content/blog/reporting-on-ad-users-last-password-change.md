@@ -9,7 +9,7 @@ tags:
   - "powershell"
   - "reporting"
   - "script"
-heroImage: "/blog-intune-tech.png"
+heroImage: "/hero-identity.svg"
 description: "Short Technote on how to use PowerShell to report on when users last changed their password"
 ---
 

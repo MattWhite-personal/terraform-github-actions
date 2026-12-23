@@ -10,7 +10,7 @@ tags:
   - "config"
   - "rancid"
   - "wireless"
-heroImage: "/blog-monitoring-header.png"
+heroImage: "/hero-network.svg"
 description: "How to resolve backup of legacy Cisco Aironet devices using RANCID"
 ---
 
