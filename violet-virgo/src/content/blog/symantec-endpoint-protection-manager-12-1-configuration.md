@@ -7,7 +7,7 @@ tags:
   - "antivirus"
   - "endpoint-protection"
   - "symantec"
-heroImage: "/hero-backup.svg"
+heroImage: "/hero-monitoring.svg"
 description: "Technote that describes issues with Symantec Endpoint Protection Manager not protecting the SQL database instance and clearing out historical transaction logs and data."
 ---
 
